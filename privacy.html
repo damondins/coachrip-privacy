@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coach Rip Bowling — Privacy Policy</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+    color: #222;
+    line-height: 1.55;
+    background: #fafafa;
+  }
+  header {
+    border-bottom: 3px solid #ff6a00;
+    padding-bottom: 16px;
+    margin-bottom: 32px;
+  }
+  h1 { margin: 0 0 6px; font-size: 28px; font-style: italic; }
+  h1 em { color: #ff6a00; }
+  .updated { color: #888; font-size: 13px; }
+  h2 { margin-top: 32px; font-size: 18px; color: #111; border-left: 4px solid #ff6a00; padding-left: 12px; }
+  h3 { margin-top: 20px; font-size: 15px; color: #333; }
+  p, li { font-size: 15px; }
+  ul { padding-left: 22px; }
+  code { background: #eee; padding: 1px 6px; border-radius: 3px; font-size: 13px; }
+  a { color: #c83800; }
+  .box { background: #fff; border: 1px solid #eee; padding: 16px 20px; border-radius: 6px; margin: 16px 0; }
+  footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #ddd; color: #888; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1><em>Coach Rip Bowling</em> — Privacy Policy</h1>
+  <div class="updated">Last updated: April 8, 2026</div>
+</header>
+
+<p>
+  Coach Rip Bowling ("Coach Rip," "the app," "we") is a personal bowling scorekeeping
+  and coaching app built by an independent developer. This policy explains what information
+  the app collects, how it is used, and your choices. It is written in plain English because
+  the app has very simple data handling: almost everything stays on your phone.
+</p>
+
+<h2>Short version</h2>
+<div class="box">
+  <ul>
+    <li>Your scores, stats, practice logs, ball profiles, photos, and settings are stored <strong>only on your device</strong>.</li>
+    <li>The app does <strong>not</strong> have user accounts, does <strong>not</strong> sign you up for anything, and does <strong>not</strong> sell or share your information.</li>
+    <li>The microphone is used only for on-device voice commands. Audio is <strong>not</strong> uploaded or recorded to any server.</li>
+    <li>If you choose to use the optional <strong>Coach AI</strong> video-analysis feature, short video clips you explicitly upload are sent from your phone to Anthropic's Claude API using your own API key. No other Coach Rip data is sent to Anthropic.</li>
+    <li>The optional <strong>League &amp; Tournament Lookup</strong> feature queries public pages on LeagueSecretary.com and bowl.com using anonymous requests. No personal information is sent.</li>
+  </ul>
+</div>
+
+<h2>1. Information stored on your device</h2>
+<p>Coach Rip stores the following data locally on your phone using the operating system's standard on-device storage. This data never leaves your device unless you explicitly trigger a feature that sends it (see Section 3):</p>
+<ul>
+  <li>Bowler profiles, names, handedness, and preferences you enter</li>
+  <li>Games, frames, rolls, pin-leave data, and computed statistics</li>
+  <li>Practice-mode logs, drills, and notes</li>
+  <li>Ball arsenal entries (name, weight, layout, surface, notes, photos you add)</li>
+  <li>Settings, display preferences, and coaching configuration</li>
+  <li>Voice-command transcripts are processed on-device and are not stored after the command executes</li>
+</ul>
+<p>Uninstalling the app deletes this data.</p>
+
+<h2>2. Microphone and speech recognition</h2>
+<p>
+  Coach Rip uses the microphone only when you enable voice commands. Speech recognition
+  is performed on-device using the operating system's built-in speech framework (Apple Speech
+  on iOS). Audio is <strong>not</strong> recorded to a file, <strong>not</strong> uploaded to any server, and
+  <strong>not</strong> shared with third parties. The microphone permission prompt in iOS explains this.
+</p>
+
+<h2>3. Optional features that send data off-device</h2>
+
+<h3>3a. Coach AI video analysis (optional)</h3>
+<p>
+  Coach Rip includes an optional feature where you can upload a short video clip (typically
+  under 30 seconds) of your bowling delivery for AI analysis and coaching feedback. This feature
+  is off by default. To use it, you must:
+</p>
+<ul>
+  <li>Provide your own API key for <a href="https://www.anthropic.com">Anthropic's Claude API</a>, and</li>
+  <li>Explicitly tap the "Coach AI — Upload Video" button and choose a clip.</li>
+</ul>
+<p>
+  When you use this feature, the app extracts still frames from the clip you selected and
+  sends them directly from your phone to Anthropic's API along with a coaching prompt and
+  a short summary of recent frames (ball count, pin leaves, ball info you entered).
+  <strong>This request goes from your device to Anthropic directly — Coach Rip does not operate a
+  server and has no access to your video, your API key, or Anthropic's response.</strong>
+</p>
+<p>
+  Anthropic's handling of this data is governed by their own privacy policy and usage policy.
+  See <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>.
+</p>
+
+<h3>3b. League &amp; tournament lookup (optional)</h3>
+<p>
+  The app can query public JSON endpoints on LeagueSecretary.com and bowl.com to help you
+  find your league, tournament, or center. These queries are anonymous — no account, name,
+  email, or other personal information is sent. Only the search terms you enter
+  (e.g. a state, a center name, a league ID) are included in the request.
+</p>
+
+<h3>3c. Photo library access (optional)</h3>
+<p>
+  If you attach a photo to a ball profile, Coach Rip asks for photo-library access. The
+  photo is stored only on your device as part of the ball profile. It is not uploaded.
+</p>
+
+<h2>4. What we do NOT do</h2>
+<ul>
+  <li>No analytics, telemetry, or crash reporting SDKs are integrated (no Google Analytics, Firebase Analytics, Sentry, Amplitude, Mixpanel, Facebook SDK, etc.).</li>
+  <li>No advertising. No ad networks. No ad tracking.</li>
+  <li>No sale, rental, or sharing of personal information with third parties.</li>
+  <li>No user accounts, sign-in, or cloud sync in the TestFlight build.</li>
+  <li>No location tracking.</li>
+  <li>No contacts access.</li>
+</ul>
+
+<h2>5. Children's privacy</h2>
+<p>
+  Coach Rip is intended for general audiences but is not directed at children under 13.
+  It does not knowingly collect personal information from children. Because the app stores
+  data only on the user's device, parents can remove all stored data by uninstalling the app.
+</p>
+
+<h2>6. Future features (not in TestFlight build)</h2>
+<p>
+  Planned future features may include optional user accounts, cloud sync of bowling data,
+  and in-app purchases. None of these are present in the TestFlight build covered by this
+  policy. When any of them ship, this policy will be updated and you will be notified in-app
+  before any personal information is collected or uploaded.
+</p>
+
+<h2>7. Your choices and rights</h2>
+<ul>
+  <li>You can disable the microphone and voice features in the iOS Settings app under <em>Coach Rip Bowling → Microphone</em>.</li>
+  <li>You can choose never to use the Coach AI or League Lookup features; everything else in the app works offline.</li>
+  <li>You can delete all app data by uninstalling the app.</li>
+  <li>If you are in the EU, UK, or California and wish to exercise privacy rights under GDPR, UK GDPR, or CCPA/CPRA, contact the developer at the email below. Because Coach Rip does not have user accounts or a server, we do not hold a file about you to export or delete — uninstalling the app removes your data.</li>
+</ul>
+
+<h2>8. Changes to this policy</h2>
+<p>
+  If this policy is updated, the "Last updated" date at the top will change. Material changes
+  will be announced in the app's release notes on TestFlight or the App Store.
+</p>
+
+<h2>9. Contact</h2>
+<p>
+  Questions or concerns about this policy can be sent to:
+  <a href="mailto:damon.dinsmore@gmail.com">damon.dinsmore@gmail.com</a>
+</p>
+
+<footer>
+  Coach Rip Bowling — built with care by an independent bowler-developer.
+</footer>
+
+</body>
+</html>
